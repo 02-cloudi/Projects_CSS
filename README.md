@@ -19,7 +19,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html Boiler Plate
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html Elements, Attributes and Comment
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html & CSS Elements
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html & CSS Attributes, Values, Comment
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Inline and Block Elements
 
