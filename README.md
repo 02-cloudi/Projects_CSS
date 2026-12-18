@@ -21,11 +21,15 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html & CSS Syntax
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html & CSS Elements
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html Elements & Void Elements
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html Inline and Block Elements
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; CSS Selectors & Specificity 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; CSS Pseudo Classes & Elements
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Html & CSS Attributes, Values, Comment
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./dot-icon.svg" align="absmiddle" width="15" alt="Dot icon" />&nbsp; Inline and Block Elements
 
 <img src="./line.png" width="100%" height="80" alt="Line" />
 
