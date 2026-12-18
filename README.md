@@ -1,6 +1,8 @@
 
 <img src="./header1.svg" width="100%" alt="Banner">
 
+<img src="./rocket.png" width="200" alt="Rocket icon" />
+
 <br>
 
 <img src="./Tech-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>Technology used :</big>
