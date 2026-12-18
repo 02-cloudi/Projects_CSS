@@ -5,8 +5,6 @@
   <img src="./top.png" width="100" height="80" alt="cloud icon" />
   <img src="./top.png" width="100" height="80" alt="cloud icon" />
   <img src="./top.png" width="100" height="80" alt="cloud icon" />
-  <img src="./top.png" width="100" height="80" alt="cloud icon" />
-  <img src="./top.png" width="100" height="80" alt="cloud icon" />
 </p>
 
 <img src="./Tech-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>Technology used :</big>
