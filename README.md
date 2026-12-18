@@ -2,9 +2,14 @@
 <img src="./header1.svg" width="100%" alt="Banner">
 
 <p align="center">
-  <img src="./top.png" width="250" height="80" alt="cloud icon" />
+  <img src="./top.png" width="300" height="120" alt="cloud icon" />
 </p>
-<br>
+<p align="left">
+  <img src="./top.png" width="300" height="120" alt="cloud icon" />
+</p>
+<p align="right">
+  <img src="./top.png" width="300" height="120" alt="cloud icon" />
+</p>
 
 <img src="./Tech-icon.svg" align="absmiddle" width="30" alt="Tech icon" />&nbsp;<big>Technology used :</big>
 
