@@ -2,7 +2,7 @@
 <img src="./header1.svg" width="100%" alt="Banner">
 
 <p align="center">
-  <img src="./top.png" width="300" height="100" alt="cloud icon" />
+  <img src="./top.png" width="300" height="80" alt="cloud icon" />
 </p>
 <br>
 
