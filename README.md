@@ -1,7 +1,7 @@
 
 <img src="./header1.svg" width="100%" alt="Banner">
 
-<img src="./rocket.png" align="center" width="200" alt="Rocket icon" />
+<img src="./rocket.png" text-align="center" width="200" alt="Rocket icon" />
 
 <br>
 
