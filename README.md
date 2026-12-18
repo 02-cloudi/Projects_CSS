@@ -3,11 +3,7 @@
 
 <p align="center">
   <img src="./top.png" width="300" height="120" alt="cloud icon" />
-</p>
-<p align="left">
   <img src="./top.png" width="300" height="120" alt="cloud icon" />
-</p>
-<p align="right">
   <img src="./top.png" width="300" height="120" alt="cloud icon" />
 </p>
 
